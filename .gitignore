@@ -1,0 +1,1 @@
+Nothing needs to be added to the .gitignore file based on the provided file changes. The deletion of 'index.html' does not require any new ignore rules, as it's a standard HTML file that would typically be tracked in version control. No build artifacts, dependency directories, temporary files, or other commonly ignored files are present in the changes.
